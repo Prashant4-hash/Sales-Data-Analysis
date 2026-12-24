@@ -27,8 +27,3 @@ python -m venv .venv
 pip install pandas numpy matplotlib seaborn
 python sales_analysis.py
 
-### Quick Client-Facing Polish
-* **Short case-study blurb (Upwork/LinkedIn):** *"Built a reproducible Python (`pandas`, `matplotlib`, `seaborn`) sales-cleaning and reporting workflow that cut 10 duplicate/invalid rows, engineered monthly revenue metrics, and generated executive trend charts."*
-* **One honest caveat to keep:** Note that the current dataset is synthetic (`sales_raw.csv`), so clients know you built the pipeline—and can easily swap in their export.
-
-**The Nudge:** Commit `sales_analysis.py`, `README.md`, `.gitignore`, the CSVs, and the three PNGs, then share a real client-style CSV if you want me to adapt the script's column mapping.
